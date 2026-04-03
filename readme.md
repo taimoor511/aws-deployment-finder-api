@@ -1,0 +1,1 @@
+http://localhost:3001/amplifysearch?query=https://github.com/Quecko-Org/prices-frontend
